@@ -1,6 +1,6 @@
 # Reviewer quick-start
 
-This repository accompanies Project 66. The latest editorial author-review manuscript is *PV Laboratory Test Planning by Decision Task: A Retrospective Cross-Climate Audit of Reused Measurement Orders* (E7-F4); the separately archived journal-neutral R21 draft and older titles are preserved for provenance. The new E7-F4 derived audit and figure/source manifest are at [reproducibility/E7F4](reproducibility/E7F4).
+This repository accompanies Project 66. The latest editorial author-review manuscript is *PV Laboratory Test Planning by Decision Task: A Retrospective Cross-Climate Audit of Reused Measurement Orders* (E7-F5, link-only revision of E7-F4); the separately archived journal-neutral R21 draft and older titles are preserved for provenance. The new E7-F4 derived audit and figure/source manifest are at [reproducibility/E7F4](reproducibility/E7F4).
 
 **Quick check for the new public E7-F4 ledger:** `python reproducibility/E7F4/scripts/verify_public_ledgers.py`. This checks published archived assertions and figure IDs, not producer raw data.
 
