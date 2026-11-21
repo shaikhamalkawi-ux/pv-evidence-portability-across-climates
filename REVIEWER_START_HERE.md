@@ -1,6 +1,8 @@
 # Reviewer quick-start
 
-This repository accompanies the manuscript *Directional Portability of PV Characterization Sequences: Measurement Burden and Shortlist Exclusion Across Climates*.
+This repository accompanies Project 66. The latest editorial author-review manuscript is *PV Laboratory Test Planning by Decision Task: A Retrospective Cross-Climate Audit of Reused Measurement Orders* (E7-F4); the separately archived journal-neutral R21 draft and older titles are preserved for provenance. The new E7-F4 derived audit and figure/source manifest are at [reproducibility/E7F4](reproducibility/E7F4).
+
+**Quick check for the new public E7-F4 ledger:** `python reproducibility/E7F4/scripts/verify_public_ledgers.py`. This checks published archived assertions and figure IDs, not producer raw data.
 
 Two verification routes are available.
 
@@ -34,7 +36,7 @@ The separately preserved SHA-locked complete replay archive previously passed **
 
 Supplementary Table S7 has an additional author-provided reviewer ZIP, `SolarCompass_TableS7_Reviewer_Code_And_Derived_Data_NoRaw.zip`, to be uploaded as a separate journal supplemental file. It contains `support_exclusion_audit.py`, the fixed 27-node grid, the frozen support-gate registry, 40-target derived geometry outcomes, manifests, a replay verifier, and source acquisition notes. It does **not** redistribute producer-owned logger files, and it is **not** part of this public repository's derived-only replay script. Reviewers should use the manuscript supplemental upload, not assume that S7 can be reproduced from this GitHub checkout alone.
 
-The current manuscript is a 31 October 2026 **Solar Compass** author-review candidate, not an IEEE OJIM submission or a published article. MR4 adds clear source-verified chronological deployment limitations for Cocoa and Eugene and explicit within-grid conditioning; it makes no new calculation or experimental validation claim. The frozen reproducibility-code snapshot cited by MR4 is `9a8dea54c5ec266d7d3c995fc73b61bb08f5bc60`.
+**Historical note:** The 31 October 2026 Solar Compass MR4 author-review draft has since been superseded by E7-F4. Its reproducibility-code snapshot `9a8dea54c5ec266d7d3c995fc73b61bb08f5bc60` remains a fixed historical source identity. E7-F4 is not a published or accepted article. The frozen reproducibility-code snapshot cited by MR4 is `9a8dea54c5ec266d7d3c995fc73b61bb08f5bc60`.
 
 ## Claim boundaries
 

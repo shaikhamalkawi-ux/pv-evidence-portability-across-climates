@@ -1,0 +1,50 @@
+asset,checked_claim,evidence,verification_level,status
+main Figure 1,12 ESTI modules and 24 common nodes,Gate05 derived panel,derived source,PASS
+main Figure 1,288 powers and 66 pair comparisons,"12*24, nC2",mathematical + source,PASS
+main Figure 1,"Albuquerque ESTI 36,898 (not StageA 36,911)",ESTI24_SENSOR_SENSITIVITY.csv vs S7,distinct geometry,PASS
+main Figure 1,Cocoa to Eugene 14->8 and 14->17 from S12,original nine-panel 5-site PDF vs ESTI separate,archived replay,PASS
+main Figure 2,five source rows x five target environments,S1 frozen 5x5 matrix,frozen source and rendering,PASS
+main Figure 3,four 34-plant sets and one 32-complete Eugene set,R21 170 records + 2 unresolved plant records,independent primary derived,PASS
+main Figure 4,12 correct-complete reversals /184,R21 190 derived record primary,independent recomputed,PASS
+main Figure 4,11 distinct target records,R21 12 derived rows,independent recomputed,PASS
+main Figure 4,21 of 79 improve pair mean but worsen both workload proxies,R21 190 primary derived record,independent recomputed,PASS
+main Figure 4,"Cocoa->Eugene Kwin 14->8, Kall 14->17 and mean 8.083->8.750",archived original three US table S12,"frozen original, NOT Trieste Italy",PASS
+main Figure 4,Cocoa->Eugene module-cell proxy 118->133,"original U.S. target S12, NOT Trieste Italy",archived original S12,PASS
+main Figure 5,184 correct allpair complete; 12 strict reversals,R21 190 records + plot count,independent derived,PASS
+supp Figure 1,off-target mean/worst Eugene 58.25/68.83,S1 5x5 frozen matrix,frozen row arithmetic,PASS
+supp Figure 1,off-target Albuquerque -0.19 mean and +1.35 worst,S1 5x5 frozen matrix,frozen row arithmetic,PASS
+supp Figure 2,31 plants with eligible quarters,plotted original quarter source labels,published graph readback; not raw weather,PASS
+supp Figure 2,30/31 plants without a single stable best order across plotted quarter rows,plotted per-quarter best source labels,"source figure algebra, not raw weather",PASS
+supp Figure 3,79 pair-mean-improving cases under stipulated fuzzy weight,R21 derived rows,independent derived,PASS
+supp Figure 4,Stage-B exact 11-unit q threshold,original 11 nominal Yf from NREL report,recomputed Fraction; plot geometry,PASS
+supp Figure 5,graph decomposition of exactly 12 strict cases,R21 Graph_12ValidReversals source,derived source,PASS
+supp Figure 5,eight winner-star and 28 other edges for nine PV products,36 complete pairs,algebra,PASS
+supp Figure 6,ESTI Albuquerque sensor1 20->19 Kwin and 21->23 Kall,Gate05 derived 66 pairs per run,independent aggregation,PASS
+supp Figure 6,ESTI median4 21->23 Kwin,Gate05 derived,independent aggregation,PASS
+supp Figure 7,Gate06 has 5x512=2560 simulated perturbation records,Gate06 fresh derived verifier,recomputed derived,PASS
+supp Figure 7,"Gate08 4x128=512 plus original; 67,716 pairs",Gate08 freshly executed with original ESTI publisher literals,fresh deterministic author-side replay,PASS
+supp Figure 7,"Gate08 correct task reversals 114,81,66,28 under perturbed references",Gate08 freshly executed with original ESTI publisher literals,fresh deterministic author-side replay,PASS
+full manuscript prose,56 bibliography entries cited,latex source citation-key match,"bibliographic integrity, not full-text accuracy",PASS
+full manuscript prose,"12 main equations, 7 main tables, 5 main figures",latex executable source,structural audit,PASS
+full supplement prose,"18 regular tables +1 longtable, 7 figures",latex executable supplement source,structural audit,PASS
+cross-source semantics,Eugene 118->133 must not be confused with Trieste 119->126,R21 Trieste primary + original S12 Eugene,distinct target identification,PASS
+cross-source semantics,"Albuquerque StageA 36,911 vs ESTI 36,898 are distinct grids",R12 S7 vs Gate05 sensor1,distinct response support,PASS
+manuscript.tex,graphics file exists: 01_Applied_MeasurementChain.pdf,embedded input graphic,asset integrity,PASS
+manuscript.tex,graphics file exists: five_site_transfer_heatmap.pdf,embedded input graphic,asset integrity,PASS
+manuscript.tex,graphics file exists: brazil_external_source_excess.pdf,embedded input graphic,asset integrity,PASS
+manuscript.tex,graphics file exists: 02_CocoaEugene_TaskReversal.pdf,embedded input graphic,asset integrity,PASS
+manuscript.tex,graphics file exists: task_portability_reversal_map_with_inset.pdf,embedded input graphic,asset integrity,PASS
+supplement.tex,graphics file exists: 05_OffTarget_MeanVsWorst.pdf,embedded input graphic,asset integrity,PASS
+supplement.tex,graphics file exists: brazil_quarter_source_choice.pdf,embedded input graphic,asset integrity,PASS
+supplement.tex,graphics file exists: Figure_A_AlphaCut_CampaignRobustness.pdf,embedded input graphic,asset integrity,PASS
+supplement.tex,graphics file exists: Figure_B_FuzzyShortlistThresholds.pdf,embedded input graphic,asset integrity,PASS
+supplement.tex,graphics file exists: Figure_Graph12_StarVsOther.pdf,embedded input graphic,asset integrity,PASS
+supplement.tex,graphics file exists: 03_ESTI_SourceDistinct_Results.pdf,embedded input graphic,asset integrity,PASS
+supplement.tex,graphics file exists: 04_VirtualSensitivity_And_Precision.pdf,embedded input graphic,asset integrity,PASS
+Figure_A_AlphaCut_CampaignRobustness.pdf,byte-identical to C2 style snapshot,C2 frozen graphic asset hash,visual asset provenance,PASS
+Figure_B_FuzzyShortlistThresholds.pdf,byte-identical to C2 style snapshot,C2 frozen graphic asset hash,visual asset provenance,PASS
+Figure_Graph12_StarVsOther.pdf,byte-identical to C2 style snapshot,C2 frozen graphic asset hash,visual asset provenance,PASS
+brazil_external_source_excess.pdf,byte-identical to C2 style snapshot,C2 frozen graphic asset hash,visual asset provenance,PASS
+brazil_quarter_source_choice.pdf,byte-identical to C2 style snapshot,C2 frozen graphic asset hash,visual asset provenance,PASS
+five_site_transfer_heatmap.pdf,byte-identical to C2 style snapshot,C2 frozen graphic asset hash,visual asset provenance,PASS
+task_portability_reversal_map_with_inset.pdf,byte-identical to C2 style snapshot,C2 frozen graphic asset hash,visual asset provenance,PASS

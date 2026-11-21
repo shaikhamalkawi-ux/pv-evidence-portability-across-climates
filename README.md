@@ -1,14 +1,17 @@
-> **Current public review update (8 November 2026):** Reproducibility materials for the R18 validity-gated task-reversal audit are in [reproducibility/R18](reproducibility/R18), with a reproducible, source-hash-gated magnified figure in [figures/R19](figures/R19). The underlying 190-row decision ledger and 12-case table are derived records, not third-party raw PV measurements or an independent prospective experiment. These public files do not establish measured lab-time savings or a calibrated risk bound. The manuscript's MDPI-specific author-review template is kept outside this public repository. The complete **journal-neutral R19 working manuscript and supplement PDFs**, plus a source ZIP without the publisher template, are now in [preprint/](preprint/). These PDFs are not accepted journal articles.\n\n# PV Evidence Portability Across Climates
+# PV Evidence Portability Across Climates
 
-The **R21 journal-neutral author-review manuscript, full Supplementary PDF and public LaTeX** are in [preprint/R21](preprint/R21). The publisher-specific MDPI template remains outside the public GitHub repository. No peer review, acceptance, publisher DOI or prospective measurement validation is implied.
+> **Current public code/derived-data sync (22 November 2026):** E7-F4 is the latest *editorial author-review* copy. Its source lock, 162 archived numerical assertions, 49 archived figure/text checks and 13 approved-figure SHA-256 identities are in [reproducibility/E7F4](reproducibility/E7F4). The original 190 historical Stage-A order/target decisions and 32,400 pair-decision records are already public in [results/](results/) and are not duplicated. This sync changes no scientific findings, does not certify physical early stopping or measured lab time, and does not redistribute third-party raw PV/meteorological data, published ESTI source matrices or MDPI templates. The E7-F4 paper remains in author review, **not published or accepted**.
+
+
+The latest publicly hosted **journal-neutral working draft is R21**, in [preprint/R21](preprint/R21); the current E7-F4 MDPI-template author-review manuscript is maintained separately and has not been submitted. The publisher-specific MDPI template remains outside the public GitHub repository. No peer review, acceptance, publisher DOI or prospective measurement validation is implied.
 
 **R21 mathematical explanation (14 November 2026).** The [R21 derived graph audit](reproducibility/R21/README.md) decomposes the same 36 pair-depth edges into an eight-edge correct-winner star and 28 other edges, with source-hash-gated independent checks for the 12 retrospectively valid task reversals. A Pareto appendix compares only the six tested orders. No new original PV measurements, physical cost experiment or prospective decision certificate is claimed.
 
 **R20 preference-space interpretation (derived-only, 14 November 2026).** The [R20 reproducer](reproducibility/R20/README.md) classifies 79 historical replays into 34 all-positive-weight improvements, 30 all-positive-weight deteriorations and 15 weight-sensitive cases. Fuzzy alpha-cuts and shortlist-tolerance profiles are illustrative **decision preferences**; no instrument uncertainty, measured cost ratio, expert elicitation or prospective validation is claimed. This is a bounded interpretation of unchanged R19 response and decision data.
 
-**Code and derived-result companion** to the current Project 66 working manuscript:
+**Code and derived-result companion** to the current Project 66 author-review paper:
 
-*Decision-Task Portability of PV Characterization Sequences: A Retrospective Cross-Climate Audit*
+*PV Laboratory Test Planning by Decision Task: A Retrospective Cross-Climate Audit of Reused Measurement Orders*
 
 Historical archive title (preserved for provenance): *Directional Portability of PV Characterization Sequences: Measurement Burden and Shortlist Exclusion Across Climates*.
 

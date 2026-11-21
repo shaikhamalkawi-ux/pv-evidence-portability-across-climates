@@ -1,0 +1,6 @@
+{
+  "tests_total": 162,
+  "passed": 162,
+  "failed": [],
+  "scope": "Independent exact recomputation from R21 primary derived pair rows + original NREL workbook R06/E3 + published nominal yields + S7/ESTI/Gate06 derived ledgers. Not a new raw nine-panel weather replay."
+}

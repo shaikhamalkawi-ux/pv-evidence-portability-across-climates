@@ -1,5 +1,8 @@
 # Reviewer access and scope
 
+**Current E7-F4 derived-data sync (22 November 2026).** The latest editorial author-review paper is *PV Laboratory Test Planning by Decision Task: A Retrospective Cross-Climate Audit of Reused Measurement Orders*. [reproducibility/E7F4](reproducibility/E7F4) publishes 162 E7-A1 archived numerical assertions, 49 E7-A1 figure/text assertions, SHA-256 provenance for the 13 unchanged E7-F4 approved figure assets and a verifier for these public records. It is not a new raw-producer replay and it does not release the author-controlled Gate08/ESTI original input data. The underlying Stage-A decisions are already hosted in `results/`. Submission, third-party source rights and physical early-stop certification remain separate gates.
+
+
 This public repository provides three levels of reproducibility support for the manuscript.
 
 1. **Included derived-result checks.** `verify_derived_only.sh` reconstructs the archived independent Stage-A output assertions, and `stageB_derived_audit/reproduce/verify_shortlists.py` reproduces the Stage-B exact-unit Cocoa/Eugene table calculation.
